@@ -1,137 +1,83 @@
-[
-  {
-    "id": 1,
-    "name": "Lripsome Men Cargos",
-    "category": "men_cargos",
-    "price": 440,
-    "sizes": ["28", "30", "32", "34"],
-    "image": "https://i.ibb.co/tpxD4fhr/Screenshot-20260810-154138-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 2,
-    "name": "Povaxpo Men Cargos",
-    "category": "men_cargos",
-    "price": 366,
-    "sizes": ["28", "30", "32", "34"],
-    "image": "https://i.ibb.co/kbNsrkp/Screenshot-20260810-154350-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 3,
-    "name": "ERENCHINO Men Cargos",
-    "category": "men_cargos",
-    "price": 340,
-    "sizes": ["28", "30", "32", "34"],
-    "image": "https://i.ibb.co/pvx4GMjY/Screenshot-20260810-154527-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 4,
-    "name": "RAAVI Men Cargos",
-    "category": "men_cargos",
-    "price": 338,
-    "sizes": ["28", "30", "32", "34"],
-    "image": "https://i.ibb.co/0yXxnjD3/Screenshot-20260810-154701-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 5,
-    "name": "RGN Men Cargos",
-    "category": "men_cargos",
-    "price": 337,
-    "sizes": ["28", "30", "32", "34"],
-    "image": "https://i.ibb.co/bg6z39Nv/Screenshot-20260810-154756-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 6,
-    "name": "Starvy Oversized Men Tie & Dye Round Neck Cotton Blend White, Maroon T-Shirt",
-    "category": "men_tshirts",
-    "price": 263,
-    "sizes": ["S", "M", "L", "XL"],
-    "image": "https://i.ibb.co/5XfMxF5N/Screenshot-20260810-154910-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 7,
-    "name": "Celebrino Men Typography Round Neck Polyester White, Black T-Shirt",
-    "category": "men_tshirts",
-    "price": 193,
-    "sizes": ["S", "M", "L", "XL"],
-    "image": "https://i.ibb.co/PvCmrKKG/Screenshot-20260810-155017-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 8,
-    "name": "TRIPR Men Printed Round Neck Cotton Blend Black T-Shirt",
-    "category": "men_tshirts",
-    "price": 205,
-    "sizes": ["S", "M", "L", "XL"],
-    "image": "https://i.ibb.co/3mnjjQRx/Screenshot-20260810-155125-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 9,
-    "name": "Kyanshi Fashion Men Graphic Print Round Neck Cotton Blend Black T-Shirt",
-    "category": "men_tshirts",
-    "price": 169,
-    "sizes": ["S", "M", "L", "XL"],
-    "image": "https://i.ibb.co/rK1pwGf4/Screenshot-20260810-155227-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 10,
-    "name": "annnackel Men Graphic Print Round Neck Pure Cotton Black T-Shirt",
-    "category": "men_tshirts",
-    "price": 374,
-    "sizes": ["S", "M", "L", "XL"],
-    "image": "https://i.ibb.co/ZRwCY194/Screenshot-20260810-155318-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 11,
-    "name": "Ai+ Pulse 2 (Purple, 64 GB) (4 GB RAM)",
-    "category": "mobile",
-    "price": 9499,
-    "images": [
-      "https://i.ibb.co/6RBpv7nR/Screenshot-20260810-155519-Chrome.png",
-      "https://i.ibb.co/xRMp5wR/Screenshot-20260810-155535-Chrome.png",
-      "https://i.ibb.co/v4w27zP8/Screenshot-20260810-155547-Chrome.png",
-      "https://i.ibb.co/ynmh67wr/Screenshot-20260810-155558-Chrome.png"
-    ],
-    "image": "https://i.ibb.co/6RBpv7nR/Screenshot-20260810-155519-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 12,
-    "name": "realme C71 (Sea Blue, 64 GB) (4 GB RAM)",
-    "category": "mobile",
-    "price": 13265,
-    "images": [
-      "https://i.ibb.co/TMXHDL2M/Screenshot-20260810-155821-Chrome.png",
-      "https://i.ibb.co/BHqjJN5t/Screenshot-20260810-155830-Chrome.png",
-      "https://i.ibb.co/G3nDfbhg/Screenshot-20260810-155905-Chrome.png"
-    ],
-    "image": "https://i.ibb.co/TMXHDL2M/Screenshot-20260810-155821-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 13,
-    "name": "URBANBOX Latest Premium Casual Gym Walking Running Sneakers For Men (White, Black , 9)",
-    "category": "shoes",
-    "price": 202,
-    "sizes": ["6", "7", "8", "9", "10"],
-    "image": "https://i.ibb.co/k6SGQkb8/Screenshot-20260810-160116-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  },
-  {
-    "id": 14,
-    "name": "Pennen Lightweight Sports Running Trekking Gym Shoes Casuals For Men (Grey , 7)",
-    "category": "shoes",
-    "price": 223,
-    "sizes": ["6", "7", "8", "9", "10"],
-    "image": "https://i.ibb.co/chWmgcLS/Screenshot-20260810-160249-Chrome.png",
-    "source_tag": "CASHKARO_FLIPKART"
-  }
-]
+{
+  "topBanners": [
+    {
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900&q=80",
+      "caption": "🔥 Best Seller: Viral Oversized T-Shirt",
+      "link": "https://earnkaro.com/"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=900&q=80",
+      "caption": "✨ Trending Streetwear Drops",
+      "link": "https://earnkaro.com/"
+    }
+  ],
+  "midBanners": [
+    {
+      "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=900&q=80",
+      "caption": "👕 Oversized T-Shirts Special",
+      "link": "https://earnkaro.com/"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Oversized Graphic T-Shirt (Viral Reel Look)",
+      "category": "T-Shirts",
+      "price": "₹499",
+      "originalPrice": "₹1,299",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80",
+        "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=600&q=80",
+        "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80"
+      ],
+      "sizes": ["S", "M", "L", "XL"],
+      "description": "यह टी-शर्ट हैवी-वेट 100% कॉम्बेड कॉटन (240 GSM) से बनी है, जो पहनने में बेहद सॉफ्ट और आरामदायक है। इसका ड्रॉप-शोल्डर ओवरसाइज़्ड फिट है जो रोज़ाना और कैज़ुअल आउटिंग के लिए बढ़िया लुक देता है। सिलाई मज़बूत है और धोने के बाद रंग जल्दी फ़ीका नहीं पड़ता।",
+      "rating": 4.6,
+      "reviews": [
+        { "name": "Rahul K.", "stars": 5, "comment": "कपड़ा बहुत अच्छा है, फिटिंग बिल्कुल रील जैसी आई!" },
+        { "name": "Aman S.", "stars": 4, "comment": "इस प्राइज़ में क्वालिटी काफ़ी सही है।" }
+      ],
+      "link": "https://earnkaro.com/"
+    },
+    {
+      "id": 2,
+      "title": "Casual Slim Fit Cotton Shirt",
+      "category": "Shirts",
+      "price": "₹699",
+      "originalPrice": "₹1,599",
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80",
+        "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&q=80"
+      ],
+      "sizes": ["M", "L", "XL"],
+      "description": "प्रीमियम कॉटन-लिनेन ब्लेंड फ़ैब्रिक से तैयार की गई यह शर्ट गर्मी और हर मौसम में हवादार रहती है। कॉलर और बटन की फिनिशिंग साफ़ है, इसे जींस या चिनोज़ के साथ आसानी से पहना जा सकता है।",
+      "rating": 4.4,
+      "reviews": [
+        { "name": "Vikas M.", "stars": 5, "comment": "फैब्रिक सॉफ्ट है और लुक क्लासी लगता है।" }
+      ],
+      "link": "https://earnkaro.com/"
+    },
+    {
+      "id": 3,
+      "title": "Baggy Cargo Jeans / Pants",
+      "category": "Jeans",
+      "price": "₹899",
+      "originalPrice": "₹1,999",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80"
+      ],
+      "sizes": ["28", "30", "32", "34"],
+      "description": "मज़बूत डेनिम कॉटन ट्विल कपड़े से बनी यह बैगी कार्गो पैंट स्ट्रीटवियर लुक के लिए शानदार है। इसमें गहरे साइड पॉकेट्स हैं और हल्का स्ट्रेच होने से चलने-फिरने में कोई दिक्कत नहीं होती।",
+      "rating": 4.2,
+      "reviews": [
+        { "name": "Rohit R.", "stars": 4, "comment": "लंबाई और फिटिंग दोनों बढ़िया हैं।" }
+      ],
+      "link": "https://earnkaro.com/"
+    }
+  ]
+}
+
+
