@@ -75,65 +75,106 @@
       "link": "https://myntr.it/EqRJuk0"
     },
     {
-    "product_name": "Vrangnath Metal Bangle Set",
-    "category": "Jewellery",
-    "price": "₹299",
-    "discount": "70% off",
-    "main_image": "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/7/b/u/2-2-2-125-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm457urf9pyf6.jpeg?q=90",
-    "gallery_images": [
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/e/f/s/2-6-2-375-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm458kfynxsas.jpeg?q=90",
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/o/c/a/2-2-2-125-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm4584nyqmd82.jpeg?q=90",
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/6/8/v/2-6-2-375-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm458cgshgzkk.jpeg?q=90"
-    ],
-    "affiliate_link": ""
-  },
-  {
-    "product_name": "Heart Chain Necklace",
-    "category": "Jewellery",
-    "price": "₹199",
-    "discount": "75% off",
-    "main_image": "https://rukminim3.flixcart.com/image/822/822/xif0q/necklace-chain/r/v/r/1-heart-chain-01-chain-shino-sparkles-original-imahta8umffr5nfu.jpeg?q=90",
-    "gallery_images": [],
-    "affiliate_link": ""
-  },
-  {
-    "product_name": "Women Solid Purple Top",
-    "category": "Women's Topwear",
-    "price": "₹299",
-    "discount": "70% off",
-    "main_image": "https://rukminim3.flixcart.com/image/822/822/xif0q/top/w/d/r/xl-1-viralpurple-arati-fashion-original-imahr3nrydhtargc.jpeg?q=90",
-    "gallery_images": [
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/top/g/u/3/xxl-1-trendingpurple-arati-fashion-original-imahr3nrjb2qsmvz.jpeg?q=90",
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/top/7/d/t/s-1-viralpurple-arati-fashion-original-imahr3nrqn6xhgzv.jpeg?q=90",
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/top/m/t/6/s-1-trendingpurple-arati-fashion-original-imahr3nrqhf6z5eu.jpeg?q=90"
-    ],
-    "affiliate_link": ""
-  },
-  {
-    "product_name": "1stLov Women Solid Striped Track Pants",
-    "category": "Women's Bottomwear",
-    "price": "₹436",
-    "discount": "78% off",
-    "main_image": "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/h/t/i/34-thre-pip-1stlov-original-imahhzhxpuzd52yn.jpeg?q=90",
-    "gallery_images": [
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/w/y/f/34-thre-pip-1stlov-original-imahhzhyqqnzfnua.jpeg?q=90",
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/7/a/o/34-thre-pip-1stlov-original-imahhzhyu7g5zz9g.jpeg?q=90"
-    ],
-    "affiliate_link": ""
-  },
-  {
-    "product_name": "Viral Trend Women Track Pants (Grey / Skin)",
-    "category": "Women's Bottomwear",
-    "price": "₹436",
-    "discount": "78% off",
-    "main_image": "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/e/d/v/l-low-gry-viral-trend-original-imahpctpfvnyhhnd.jpeg?q=90",
-    "gallery_images": [
-      "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/4/h/m/s-low-skn-viral-trend-original-imahpctpnquyghch.jpeg?q=90"
-    ],
-    "affiliate_link": ""
-  },
-    {
       "id": 3,
+      "title": "Vrangnath Metal Bangle Set",
+      "category": "Jewellery",
+      "store": "Flipkart",
+      "price": "₹299",
+      "originalPrice": "₹999",
+      "image": "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/7/b/u/2-2-2-125-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm457urf9pyf6.jpeg?q=90",
+      "images": [
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/7/b/u/2-2-2-125-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm457urf9pyf6.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/e/f/s/2-6-2-375-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm458kfynxsas.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/o/c/a/2-2-2-125-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm4584nyqmd82.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/bangle-bracelet-armlet/6/8/v/2-6-2-375-na-32-viral-kashmiri-bangles-with-velvet-kelamaa-original-imahm458cgshgzkk.jpeg?q=90"
+      ],
+      "sizes": ["2.2", "2.4", "2.6", "2.8"],
+      "description": "वेलवेट टच के साथ यह वायरल कश्मीरी स्टाइल मेटल बैंगल सेट शादी, त्योहार और ट्रेडिशनल आउटफिट के लिए एक शानदार विकल्प है।",
+      "rating": 4.3,
+      "reviewCount": 420,
+      "reviews": [],
+      "link": ""
+    },
+    {
+      "id": 4,
+      "title": "Heart Chain Necklace",
+      "category": "Jewellery",
+      "store": "Flipkart",
+      "price": "₹199",
+      "originalPrice": "₹799",
+      "image": "https://rukminim3.flixcart.com/image/822/822/xif0q/necklace-chain/r/v/r/1-heart-chain-01-chain-shino-sparkles-original-imahta8umffr5nfu.jpeg?q=90",
+      "images": [
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/necklace-chain/r/v/r/1-heart-chain-01-chain-shino-sparkles-original-imahta8umffr5nfu.jpeg?q=90"
+      ],
+      "sizes": ["Free Size"],
+      "description": "सिंपल और स्टाइलिश हार्ट पेंडेंट चेन नेकलेस, जो डेली वियर और वेस्टर्न दोनों तरह के कपड़ों के साथ अच्छा लगता है।",
+      "rating": 4.5,
+      "reviewCount": 310,
+      "reviews": [],
+      "link": ""
+    },
+    {
+      "id": 5,
+      "title": "Women Solid Purple Top",
+      "category": "Women's Topwear",
+      "store": "Flipkart",
+      "price": "₹299",
+      "originalPrice": "₹999",
+      "image": "https://rukminim3.flixcart.com/image/822/822/xif0q/top/w/d/r/xl-1-viralpurple-arati-fashion-original-imahr3nrydhtargc.jpeg?q=90",
+      "images": [
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/top/w/d/r/xl-1-viralpurple-arati-fashion-original-imahr3nrydhtargc.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/top/g/u/3/xxl-1-trendingpurple-arati-fashion-original-imahr3nrjb2qsmvz.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/top/7/d/t/s-1-viralpurple-arati-fashion-original-imahr3nrqn6xhgzv.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/top/m/t/6/s-1-trendingpurple-arati-fashion-original-imahr3nrqhf6z5eu.jpeg?q=90"
+      ],
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "description": "ट्रेंडी पर्पल कलर में यह सॉलिड टॉप सॉफ्ट और आरामदायक फ़ैब्रिक से बना है, जो कॉलेज और कैज़ुअल आउटिंग के लिए बढ़िया है।",
+      "rating": 4.2,
+      "reviewCount": 560,
+      "reviews": [],
+      "link": ""
+    },
+    {
+      "id": 6,
+      "title": "1stLov Women Solid Striped Track Pants",
+      "category": "Women's Bottomwear",
+      "store": "Flipkart",
+      "price": "₹436",
+      "originalPrice": "₹1,999",
+      "image": "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/h/t/i/34-thre-pip-1stlov-original-imahhzhxpuzd52yn.jpeg?q=90",
+      "images": [
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/h/t/i/34-thre-pip-1stlov-original-imahhzhxpuzd52yn.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/w/y/f/34-thre-pip-1stlov-original-imahhzhyqqnzfnua.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/7/a/o/34-thre-pip-1stlov-original-imahhzhyu7g5zz9g.jpeg?q=90"
+      ],
+      "sizes": ["28", "30", "32", "34"],
+      "description": "साइड स्ट्राइप डिज़ाइन के साथ यह ट्रैक पैंट्स वर्कआउट, ट्रैवल और डेली कैज़ुअल वियर के लिए बेहद आरामदायक हैं।",
+      "rating": 4.4,
+      "reviewCount": 780,
+      "reviews": [],
+      "link": ""
+    },
+    {
+      "id": 7,
+      "title": "Viral Trend Women Track Pants (Grey / Skin)",
+      "category": "Women's Bottomwear",
+      "store": "Flipkart",
+      "price": "₹436",
+      "originalPrice": "₹1,999",
+      "image": "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/e/d/v/l-low-gry-viral-trend-original-imahpctpfvnyhhnd.jpeg?q=90",
+      "images": [
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/e/d/v/l-low-gry-viral-trend-original-imahpctpfvnyhhnd.jpeg?q=90",
+        "https://rukminim3.flixcart.com/image/822/822/xif0q/track-pant/4/h/m/s-low-skn-viral-trend-original-imahpctpnquyghch.jpeg?q=90"
+      ],
+      "sizes": ["S", "M", "L", "XL"],
+      "description": "आरामदायक फिटिंग और ट्रेंडी लुक के साथ आने वाली ये विमेंस ट्रैक पैंट्स रोज़ाना इस्तेमाल के लिए बेहतरीन हैं।",
+      "rating": 4.3,
+      "reviewCount": 640,
+      "reviews": [],
+      "link": ""
+    },
+    {
+      "id": 8,
       "title": "Baggy Cargo Jeans / Pants",
       "category": "Jeans",
       "store": "Flipkart",
@@ -154,6 +195,7 @@
     }
   ]
 }
+
 
 
 
