@@ -2,31 +2,33 @@
   "storeBanners": [
     {
       "name": "Flipkart",
-      "image": "https://via.placeholder.com/900x400/2874f0/ffffff?text=Shop+on+Flipkart",
-      "caption": "Flipkart Big Deals",
-      "offer": "Direct Store Access",
+      "image": "https://i.ibb.co/bRz4qMG6/1797993274921.png",
+      "caption": "Flipkart Mega Deals",
+      "offer": "Up to 50%–80% OFF",
       "link": "https://fktr.in/WfDTFaM"
     },
     {
       "name": "Myntra",
-      "image": "https://via.placeholder.com/900x400/ff3f6c/ffffff?text=Shop+on+Myntra",
-      "caption": "Myntra Style Store",
-      "offer": "Trending Brands",
+      "image": "https://i.ibb.co/jPcv3VNM/1797993323568.png",
+      "caption": "Myntra Style Drop",
+      "offer": "Up to 40%–80% OFF",
       "link": "https://myntr.it/EqRJuk0"
+    },
+    {
+      "name": "Meesho",
+      "image": "https://i.ibb.co/35HyMgQ1/1797993412068.png",
+      "caption": "Meesho Viral Drops",
+      "offer": "Starting @ ₹149 • Up to 70% OFF",
+      "link": ""
     }
   ],
   "topBanners": [
     {
-      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900&q=80",
-      "caption": "Streetwear Collection",
+      "name": "Litlyfy",
+      "image": "https://i.ibb.co/9SM8bqN/1797993213016.png",
+      "caption": "Viral Streetwear & Trending Fashion",
       "offer": "Up to 70% OFF",
       "link": "https://fktr.in/WfDTFaM"
-    },
-    {
-      "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=80",
-      "caption": "Viral Outfits Under ₹999",
-      "offer": "Trending Now",
-      "link": "https://myntr.it/EqRJuk0"
     }
   ],
   "products": [
@@ -246,8 +248,8 @@
       "images": [
         "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT7muwUIJLikCO-9ndX9Fdb62abmxaoVOggqd0p15CirrnD_2UC7rn77EoZJHQaoWOUUEuIdxIo2Bm4sY5YwX6nVii-obkOTWJnEg1ftgsVLLO2tqrZYd1L",
         "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQpQI3o2cSqan-GGFNhB_YpLLqIHhiURWbOaYr_Y6o2OcsWiJSiY_wEJmFtTkMDjYK5Z7AYva_Wcb409k6jSPNQkBQO6sm2Aun9iMlbvxd-opRaZeHnVYVMwg",
-        "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRhLYG53K3qK2xbUcbiNbI_nqcZPoBbRUAt9l4rtLYWJyX1tfePKCEj7yoT8aVc-uzTI-OENhqRE8TlajJo_NxdL-XjEaZQ5YtWEwdUoAo",
-        "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRjRuFrJ3ODMNpzCqZZrYxY82KvEdkBcuhq0hAuI0an5MknySqRYGlCRVGYr-1d1lTzzVpTaMdbTR71K-AzHJR0lt0Ww9tv856d0UhynIuAFQEIdN24zWbVPA",
+        "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRhLYG53K3qK2xbUcbiNbI_nqcZPoBbRUAt9l4rtLYWJyX1tfePKCEj7yoT8aVc-uzTI-OENhqRE8TlajJo_NxdL-XjEaZQ5YtWEwdUoAo",
+        "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRjRuFrJ3ODMNpzCqZZrYxY82KvEdkBcuhq0hAuI0an5MknySqRYGlCRVGYr-1d1lTzzVpTaMdbTR71K-AzHJR0lt0Ww9tv856d0UhynIuAFQEIdN24zWbVPA",
         "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSPiWe_cu6PeeA2cQPnX_pP51RNC3LpHmOC-uiZ2VsKqn6zyq6dDhknA3KYlJ7Uoa-AeBVyONhcB_PIqD3e-6m0sm1R6E_KmFTuh_PD8Zib"
       ],
       "sizes": ["XS", "S", "M", "L", "XL"],
@@ -259,7 +261,3 @@
     }
   ]
 }
-
-
-
-
