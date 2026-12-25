@@ -1,20 +1,65 @@
 [
   {
     "id": "1",
-    "title": "Adhoori Kahani",
-    "artist": "Pain Series",
-    "category": "Sad",
-    "youtubeId": "Mc8R7liKiGk",
-    "thumbnail": "https://i.ytimg.com/vi/Mc8R7liKiGk/hqdefault.jpg",
+    "title": "Sanam Re",
+    "artist": "Arijit Singh & Mithoon",
+    "category": "Romantic",
+    "youtubeId": "w0UkK7C9aBA",
+    "thumbnail": "https://i.ytimg.com/vi/w0UkK7C9aBA/hqdefault.jpg",
     "trending": true
   },
   {
     "id": "2",
-    "title": "Naya Gaana Ka Naam",
-    "artist": "Artist Ka Naam",
+    "title": "Lo Maan Liya",
+    "artist": "Arijit Singh",
+    "category": "Sad",
+    "youtubeId": "OCOvt4cci_c",
+    "thumbnail": "https://i.ytimg.com/vi/OCOvt4cci_c/hqdefault.jpg",
+    "trending": true
+  },
+  {
+    "id": "3",
+    "title": "Phir Chala",
+    "artist": "Jubin Nautiyal",
+    "category": "Sad",
+    "youtubeId": "l-_RQh1nqE4",
+    "thumbnail": "https://i.ytimg.com/vi/l-_RQh1nqE4/hqdefault.jpg",
+    "trending": false
+  },
+  {
+    "id": "4",
+    "title": "Malang",
+    "artist": "Ved Sharma",
     "category": "Romantic",
-    "youtubeId": "YAHAN_YOUTUBE_VIDEO_ID_DALEN",
-    "thumbnail": "https://i.ytimg.com/vi/YAHAN_YOUTUBE_VIDEO_ID_DALEN/hqdefault.jpg",
+    "youtubeId": "Ccc4roYdmyM",
+    "thumbnail": "https://i.ytimg.com/vi/Ccc4roYdmyM/hqdefault.jpg",
+    "trending": true
+  },
+  {
+    "id": "5",
+    "title": "Kaun Tujhe",
+    "artist": "Palak Muchhal",
+    "category": "Romantic",
+    "youtubeId": "vpLlgOgp_Y4",
+    "thumbnail": "https://i.ytimg.com/vi/vpLlgOgp_Y4/hqdefault.jpg",
+    "trending": true
+  },
+  {
+    "id": "6",
+    "title": "Sun Raha Hai Na Tu",
+    "artist": "Ankit Tiwari",
+    "category": "Sad",
+    "youtubeId": "pEYrumhh13c",
+    "thumbnail": "https://i.ytimg.com/vi/pEYrumhh13c/hqdefault.jpg",
+    "trending": true
+  },
+  {
+    "id": "7",
+    "title": "Baaton Ko Teri",
+    "artist": "Arijit Singh",
+    "category": "Sad",
+    "youtubeId": "guIq2y4nUf8",
+    "thumbnail": "https://i.ytimg.com/vi/guIq2y4nUf8/hqdefault.jpg",
     "trending": false
   }
 ]
