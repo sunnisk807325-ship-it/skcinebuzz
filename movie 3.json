@@ -1,8 +1,20 @@
-{
-  "id": "1",
-  "title": "Aapke Gaane Ka Naam",
-  "artist": "Singer / Channel Name",
-  "category": "Sad",
-  "youtubeId": "Mc8R7liKiGk",
-  "thumbnail": "https://img.youtube.com/vi/Mc8R7liKiGk/hqdefault.jpg"
-}
+[
+  {
+    "id": "1",
+    "title": "Adhoori Kahani",
+    "artist": "Pain Series",
+    "category": "Sad",
+    "youtubeId": "Mc8R7liKiGk",
+    "thumbnail": "https://i.ytimg.com/vi/Mc8R7liKiGk/hqdefault.jpg",
+    "trending": true
+  },
+  {
+    "id": "2",
+    "title": "Naya Gaana Ka Naam",
+    "artist": "Artist Ka Naam",
+    "category": "Romantic",
+    "youtubeId": "YAHAN_YOUTUBE_VIDEO_ID_DALEN",
+    "thumbnail": "https://i.ytimg.com/vi/YAHAN_YOUTUBE_VIDEO_ID_DALEN/hqdefault.jpg",
+    "trending": false
+  }
+]
