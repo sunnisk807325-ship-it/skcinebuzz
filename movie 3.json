@@ -1,52 +1,79 @@
 [
   {
-    "id": "1",
-    "title": "Sochta Hoon (Slowed + Reverb)",
-    "artist": "Mohammed Rafi",
-    "category": "Sad",
-    "type": "audio_com",
-    "audioUrl": "https://audio.com/sannisk/audio/sochta-hoon-mohammed-rafi-song-slowed-reverb-sad-song-viral-trwnding-m4a-128k",
-    "thumbnail": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&q=80",
-    "trending": true
-  },
-  {
-    "id": "2",
-    "title": "Humnava Mere (Slowed + Reverb)",
-    "artist": "Jubin Nautiyal",
-    "category": "Lo-Fi",
-    "type": "audio_com",
-    "audioUrl": "https://audio.com/sannisk/audio/humnava-mere-slowed-reverb-jubin-nautiyl-m4a-128k",
-    "thumbnail": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&q=80",
-    "trending": true
-  },
-  {
-    "id": "3",
-    "title": "Mann Mera",
-    "artist": "Gajendra Verma",
-    "category": "Romantic",
-    "type": "audio_com",
-    "audioUrl": "https://audio.com/sannisk/audio/mann-mera-gajendra-verma-full-song-lyrics-m4a-128k",
-    "thumbnail": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80",
-    "trending": true
-  },
-  {
-    "id": "4",
+    "id": 1,
     "title": "Baaton Ko Teri",
     "artist": "Arijit Singh",
     "category": "Romantic",
-    "type": "audio_com",
-    "audioUrl": "https://audio.com/sannisk/audio/baaton-ko-teri-arijit-singh-full-video-song-all-is-well-romantic-love-song-m4a-128k",
-    "thumbnail": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&q=80",
-    "trending": false
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/_Baaton%20Ko%20Teri_%20%E2%9D%A4%EF%B8%8F%20_%20Arijit%20Singh%20_%20Full%20Video%20Song%20%F0%9F%8E%B6%20_%20All%20Is%20Well%20_%20Romantic%20Love%20Song%20%F0%9F%92%95(M4A_128K).m4a"
   },
   {
-    "id": "5",
-    "title": "Kalyani (Kya Fitoor)",
-    "artist": "Shreya Ghoshal, Arjn, KDS",
+    "id": 2,
+    "title": "Bekhudi (Slowed + Reverb)",
+    "artist": "Dark Mood Audio",
+    "category": "Slowed & Reverb",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/Bekhudi%20%E2%9D%A4%EF%B8%8F%E2%80%8D%F0%9F%A9%B9%20_%20Slowed%20%20%20Reverb%20_%20DARK%20MOOD%20AUDIO(M4A_128K).m4a"
+  },
+  {
+    "id": 3,
+    "title": "Dekhte Dekhte (Lofi Slowed + Reverb)",
+    "artist": "Atif Aslam",
+    "category": "Lofi",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/Dekhte%20Dekhte%20-%20Lofi%20%5B%20Slowed%20%20%20Reverb%20%5D%20_%20Atif%20Aslam%20_%20Sk%20lofi(M4A_128K).m4a"
+  },
+  {
+    "id": 4,
+    "title": "Guzaarish X Tu Jaane Na (Mashup)",
+    "artist": "Satinder Sartaaj X Pritam",
+    "category": "Mashup",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/Guzaarish%20X%20Tu%20Jaane%20Na%20-%20Mashup%20_%20Satinder%20Sartaj%20X%20Pritam%20_%20Melodious%20Mashup%20_%20Mr%20Rajpoot%20Studio(M4A_128K).m4a"
+  },
+  {
+    "id": 5,
+    "title": "Humnava Mere (Slowed + Reverb)",
+    "artist": "Jubin Nautiyal",
+    "category": "Slowed & Reverb",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/Humnava%20Mere%20(Slowed%20%20%20Reverb)%20_%20Jubin%20Nautiyl(M4A_128K).m4a"
+  },
+  {
+    "id": 6,
+    "title": "Jo Tum Mere Ho (Slowed + Reverb)",
+    "artist": "Anuv Jain",
+    "category": "Night Vibes",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/Jo%20Tum%20Mere%20Ho%20%F0%9F%8C%99%20_%20Slowed%20%20%20Reverb%20_%20Night%20Vibes%20%E2%9C%A8%F0%9F%92%97%20_JoTumMereHo%20_SlowedReverb%20_NightVibes%20_AnuvJain(M4A_128K).m4a"
+  },
+  {
+    "id": 7,
+    "title": "Kalyani",
+    "artist": "Shreya Ghoshal, ARJN, KDS, FIFTY4, RØNN",
+    "category": "Lyrical",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/KALYANI%20(WITH%20SHREYA%20GHOSHAL)%20ARJN%20_%20KDS%20_%20FIFTY4%20_%20R%C3%98NN%20_%20Kya%20Fitoor%20Door%20Raha%20Kyun%20JaayeNa%20Lyrical(M4A_128K).m4a"
+  },
+  {
+    "id": 8,
+    "title": "Mann Mera",
+    "artist": "Gajendra Verma",
     "category": "Romantic",
-    "type": "audio_com",
-    "audioUrl": "https://audio.com/sannisk/audio/kalyani-with-shreya-ghoshal-arjn-kds-fifty4-roenn-kya-fitoor-door-raha-kyun-jaayena-lyrical",
-    "thumbnail": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&q=80",
-    "trending": true
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/MANN%20MERA%20-%20Gajendra%20Verma%20_%20Full%20Song%20Lyrics%20%F0%9F%8E%A7(M4A_128K).m4a"
+  },
+  {
+    "id": 9,
+    "title": "Sochta Hoon (Slowed + Reverb)",
+    "artist": "Mohammed Rafi",
+    "category": "Sad",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/SOCHTA%20HOON%20%F0%9F%A5%B9%F0%9F%92%96%F0%9F%92%96%20(%20MOHAMMED%20RAFI%20SONG%20)%20SLOWED%20REVERB%20_sad%20_song%20_viral%20_trwnding(M4A_128K).m4a"
+  },
+  {
+    "id": 10,
+    "title": "Sanam Re (Bollywood Lofi Remix)",
+    "artist": "Arijit Singh",
+    "category": "Lofi",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/Sanam%20Re%20-%20Arijit%20Singh%20(Slowed%20%20%20Reverb)%20_%20Bollywood%20Lofi%20Remix(M4A_128K).m4a"
+  },
+  {
+    "id": 11,
+    "title": "Sanam Re (3D Lofi Slowed + Reverb)",
+    "artist": "Arijit Singh",
+    "category": "Lofi",
+    "url": "https://github.com/sunnisk807325-ship-it/Litlify/raw/refs/heads/main/Sanam%20re%20(%20Slowed%20%20%20Reverb%20)%20Song%20__%20Arijit%20Singh%20__%20Lofi%20song%203d%20style%20song%20__%20Ay%20lofi%20music(M4A_128K).m4a"
   }
 ]
