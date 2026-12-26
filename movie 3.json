@@ -1,33 +1,6 @@
 [
   {
     "id": "1",
-    "title": "Sanam Re",
-    "artist": "Arijit Singh & Mithoon",
-    "category": "Romantic",
-    "youtubeId": "w0UkK7C9aBA",
-    "thumbnail": "https://i.ytimg.com/vi/w0UkK7C9aBA/hqdefault.jpg",
-    "trending": true
-  },
-  {
-    "id": "2",
-    "title": "Lo Maan Liya",
-    "artist": "Arijit Singh",
-    "category": "Sad",
-    "youtubeId": "OCOvt4cci_c",
-    "thumbnail": "https://i.ytimg.com/vi/OCOvt4cci_c/hqdefault.jpg",
-    "trending": true
-  },
-  {
-    "id": "3",
-    "title": "Phir Chala",
-    "artist": "Jubin Nautiyal",
-    "category": "Sad",
-    "youtubeId": "l-_RQh1nqE4",
-    "thumbnail": "https://i.ytimg.com/vi/l-_RQh1nqE4/hqdefault.jpg",
-    "trending": false
-  },
-  {
-    "id": "4",
     "title": "Malang",
     "artist": "Ved Sharma",
     "category": "Romantic",
@@ -36,30 +9,22 @@
     "trending": true
   },
   {
-    "id": "5",
-    "title": "Kaun Tujhe",
-    "artist": "Palak Muchhal",
+    "id": "2",
+    "title": "Song 2 Title",
+    "artist": "Artist Name",
     "category": "Romantic",
-    "youtubeId": "vpLlgOgp_Y4",
-    "thumbnail": "https://i.ytimg.com/vi/vpLlgOgp_Y4/hqdefault.jpg",
+    "youtubeId": "3iuX138EVzQ",
+    "thumbnail": "https://i.ytimg.com/vi/3iuX138EVzQ/hqdefault.jpg",
     "trending": true
   },
   {
-    "id": "6",
-    "title": "Sun Raha Hai Na Tu",
-    "artist": "Ankit Tiwari",
+    "id": "3",
+    "title": "Song 3 Title",
+    "artist": "Artist Name",
     "category": "Sad",
-    "youtubeId": "pEYrumhh13c",
-    "thumbnail": "https://i.ytimg.com/vi/pEYrumhh13c/hqdefault.jpg",
+    "youtubeId": "jSLiG1eqSjQ",
+    "thumbnail": "https://i.ytimg.com/vi/jSLiG1eqSjQ/hqdefault.jpg",
     "trending": true
-  },
-  {
-    "id": "7",
-    "title": "Baaton Ko Teri",
-    "artist": "Arijit Singh",
-    "category": "Sad",
-    "youtubeId": "guIq2y4nUf8",
-    "thumbnail": "https://i.ytimg.com/vi/guIq2y4nUf8/hqdefault.jpg",
-    "trending": false
   }
 ]
+
