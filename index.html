@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="google-site-verification" content="ctMnsEnHZDtk7bz7pCfT4kJ62r_OU1xM-Lj8ANOgbig" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <meta name="referrer" content="no-referrer">
     <meta name="referrer" content="no-referrer">
     <title>Sk CineBuzz - Watch & Download Latest HD Movies, K-Drama & Web Series</title>
     <meta name="description" content="Download latest HD movies, Bollywood, Hollywood, South Hindi Dubbed movies, K-Drama Hindi Dubbed, Anime, and web series for free on Sk CineBuzz.">
@@ -25,7 +24,6 @@
             -webkit-tap-highlight-color: transparent;
         }
 
-        /* DEFAULT: WEBSITE VIEW */
         body {
             background-color: #060913;
             color: #ffffff;
@@ -39,7 +37,6 @@
             margin: 0 auto;
         }
 
-        /* HEADER */
         .header-bar {
             display: flex;
             align-items: center;
@@ -81,26 +78,10 @@
             box-shadow: 0 2px 8px rgba(229, 9, 20, 0.4);
         }
 
-        .brand-logo {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
+        .brand-logo { display: flex; align-items: center; gap: 8px; }
+        .brand-logo svg { width: 28px; height: 28px; fill: #E50914; }
+        .brand-logo h1 { font-size: 19px; font-weight: 800; color: #ffffff; letter-spacing: -0.3px; }
 
-        .brand-logo svg {
-            width: 28px;
-            height: 28px;
-            fill: #E50914;
-        }
-
-        .brand-logo h1 { 
-            font-size: 19px; 
-            font-weight: 800; 
-            color: #ffffff; 
-            letter-spacing: -0.3px; 
-        }
-
-        /* SEARCH BAR */
         .search-container { padding: 12px 16px 8px 16px; }
         .search-wrapper { position: relative; display: flex; align-items: center; }
         .search-wrapper .search-icon { position: absolute; left: 14px; color: #888; pointer-events: none; }
@@ -126,7 +107,6 @@
             align-items: center;
         }
 
-        /* CATEGORIES BAR (APK ONLY) */
         .category-container {
             display: none;
             gap: 8px;
@@ -146,40 +126,19 @@
             cursor: pointer;
             white-space: nowrap;
         }
-        .cat-btn.active { 
-            background-color: #E50914; 
-            color: #fff; 
-            border-color: #E50914; 
-        }
+        .cat-btn.active { background-color: #E50914; color: #fff; border-color: #E50914; }
 
-        /* SECTION HEADERS */
-        .section-header { 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
-            padding: 12px 16px 8px 16px; 
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 16px 8px 16px;
             margin-top: 6px;
         }
-
-        .section-title { 
-            font-size: 15px; 
-            font-weight: 800; 
-            color: #ffffff; 
-            display: flex; 
-            align-items: center; 
-            gap: 6px; 
-        }
-
-        .see-all-link {
-            color: #888;
-            font-size: 12px;
-            text-decoration: none;
-            font-weight: 600;
-            cursor: pointer;
-        }
+        .section-title { font-size: 15px; font-weight: 800; color: #ffffff; display: flex; align-items: center; gap: 6px; }
+        .see-all-link { color: #888; font-size: 12px; text-decoration: none; font-weight: 600; cursor: pointer; }
         .see-all-link:hover { color: #38bdf8; }
 
-        /* WEBSITE HORIZONTAL ROWS */
         .movie-grid {
             display: flex;
             flex-direction: column;
@@ -199,7 +158,6 @@
             box-shadow: 0 4px 14px rgba(0,0,0,0.4);
             position: relative;
         }
-
         .movie-card img {
             width: 105px;
             min-width: 105px;
@@ -208,7 +166,6 @@
             background: #0f172a;
             display: block;
         }
-
         .movie-info {
             padding: 12px 14px;
             display: flex;
@@ -217,7 +174,6 @@
             flex-grow: 1;
             overflow: hidden;
         }
-
         .web-meta-top {
             display: flex;
             justify-content: space-between;
@@ -228,7 +184,6 @@
             color: #64748b;
             margin-bottom: 6px;
         }
-
         .movie-info h3 {
             font-size: 14px;
             font-weight: 700;
@@ -240,7 +195,6 @@
             -webkit-box-orient: vertical;
             overflow: hidden;
         }
-
         .web-meta-bottom {
             margin-top: auto;
             display: flex;
@@ -249,7 +203,6 @@
             font-size: 11px;
             color: #94a3b8;
         }
-
         .web-badge-hd {
             background-color: #022c22;
             color: #34d399;
@@ -259,7 +212,6 @@
             padding: 1px 6px;
             border-radius: 4px;
         }
-
         .web-badge-ep {
             background-color: #3b0764;
             color: #d8b4fe;
@@ -269,7 +221,6 @@
             padding: 1px 6px;
             border-radius: 4px;
         }
-
         .card-share-btn {
             background: rgba(56, 189, 248, 0.12);
             color: #38bdf8;
@@ -281,7 +232,6 @@
             cursor: pointer;
         }
 
-        /* IN-PAGE ADS */
         .in-page-ad-box {
             margin: 15px 16px;
             background: #0f172a;
@@ -290,11 +240,11 @@
             padding: 12px;
             text-align: center;
             cursor: pointer;
+            display: none;
         }
         .in-page-ad-box p { color: #ffcc00; font-weight: 800; font-size: 13px; }
         .in-page-ad-box span { color: #94a3b8; font-size: 11px; }
 
-        /* SKELETON */
         .skeleton-card {
             background: #0b1329;
             height: 145px;
@@ -303,28 +253,10 @@
         }
         @keyframes pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 0.2; } }
 
-        /* APK VIEW */
-        body.is-apk-mode {
-            background-color: #0b0b0b !important;
-            padding-bottom: 75px !important;
-        }
-
-        body.is-apk-mode .header-bar {
-            background-color: #0b0b0b !important;
-            border-bottom: none !important;
-            padding: 14px 16px 10px 16px !important;
-        }
-
-        body.is-apk-mode .search-input {
-            background-color: #161616 !important;
-            border: 1.5px solid #222 !important;
-            border-radius: 25px !important;
-            color: #eee !important;
-        }
-
-        body.is-apk-mode .category-container {
-            display: flex !important;
-        }
+        body.is-apk-mode { background-color: #0b0b0b !important; padding-bottom: 75px !important; }
+        body.is-apk-mode .header-bar { background-color: #0b0b0b !important; border-bottom: none !important; padding: 14px 16px 10px 16px !important; }
+        body.is-apk-mode .search-input { background-color: #161616 !important; border: 1.5px solid #222 !important; border-radius: 25px !important; color: #eee !important; }
+        body.is-apk-mode .category-container { display: flex !important; }
 
         .trending-carousel-container {
             display: none;
@@ -337,61 +269,19 @@
         body.is-apk-mode .trending-carousel-container { display: block !important; }
 
         .trending-slider { display: flex; gap: 12px; }
-
-        .trend-card {
-            flex: 0 0 135px;
-            width: 135px;
-            cursor: pointer;
-            position: relative;
-            display: flex;
-            flex-direction: column;
-        }
-
+        .trend-card { flex: 0 0 135px; width: 135px; cursor: pointer; position: relative; display: flex; flex-direction: column; }
         .trend-badge {
             position: absolute;
-            top: 6px;
-            left: 6px;
+            top: 6px; left: 6px;
             background: #E50914;
             color: white;
-            font-size: 10px;
-            font-weight: 800;
-            padding: 2px 6px;
-            border-radius: 4px;
-            z-index: 2;
+            font-size: 10px; font-weight: 800;
+            padding: 2px 6px; border-radius: 4px; z-index: 2;
         }
-
-        .trend-card img {
-            width: 135px;
-            height: 195px;
-            object-fit: cover;
-            border-radius: 12px;
-            background: #1c1c1c;
-            display: block;
-            margin-bottom: 6px;
-        }
-
-        .trend-card h3 {
-            font-size: 13px;
-            font-weight: 700;
-            color: #ffffff;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            margin-bottom: 2px;
-        }
-
-        .trend-meta {
-            font-size: 11px;
-            color: #888;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-
-        .trend-meta .like-count {
-            color: #ff3366;
-            font-weight: 700;
-        }
+        .trend-card img { width: 135px; height: 195px; object-fit: cover; border-radius: 12px; background: #1c1c1c; display: block; margin-bottom: 6px; }
+        .trend-card h3 { font-size: 13px; font-weight: 700; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 2px; }
+        .trend-meta { font-size: 11px; color: #888; display: flex; align-items: center; gap: 4px; }
+        .trend-meta .like-count { color: #ff3366; font-weight: 700; }
 
         body.is-apk-mode #latestMoviesSection .movie-grid {
             display: grid !important;
@@ -399,7 +289,6 @@
             gap: 14px !important;
             padding: 0 16px !important;
         }
-
         body.is-apk-mode #latestMoviesSection .movie-card {
             flex-direction: column !important;
             background-color: #121212 !important;
@@ -407,85 +296,31 @@
             border-radius: 12px !important;
             overflow: hidden !important;
         }
-
         body.is-apk-mode #latestMoviesSection .movie-card img {
-            width: 100% !important;
-            height: 220px !important;
-            min-width: unset !important;
-            border-radius: 12px 12px 0 0 !important;
+            width: 100% !important; height: 220px !important; min-width: unset !important; border-radius: 12px 12px 0 0 !important;
         }
-
         body.is-apk-mode .web-meta-top, body.is-apk-mode .web-meta-bottom { display: none !important; }
-
-        body.is-apk-mode .apk-info-box {
-            display: flex;
-            flex-direction: column;
-            padding: 8px 10px;
-        }
-
-        body.is-apk-mode .apk-title {
-            font-size: 13px;
-            font-weight: 700;
-            color: #fff;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            margin-bottom: 4px;
-        }
-
-        body.is-apk-mode .apk-meta-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 11px;
-            margin-bottom: 2px;
-        }
-
-        body.is-apk-mode .apk-likes {
-            color: #ff3366;
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 3px;
-        }
-
+        body.is-apk-mode .apk-info-box { display: flex; flex-direction: column; padding: 8px 10px; }
+        body.is-apk-mode .apk-title { font-size: 13px; font-weight: 700; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px; }
+        body.is-apk-mode .apk-meta-row { display: flex; justify-content: space-between; align-items: center; font-size: 11px; margin-bottom: 2px; }
+        body.is-apk-mode .apk-likes { color: #ff3366; font-weight: 700; display: flex; align-items: center; gap: 3px; }
         body.is-apk-mode .apk-year { color: #888; }
         body.is-apk-mode .apk-detail { color: #888; font-size: 11px; }
 
-        /* BOTTOM NAV BAR */
         .bottom-nav-bar {
-            position: fixed;
-            bottom: 0; left: 0;
-            width: 100%;
-            height: 60px;
-            background: #0f0f0f;
-            border-top: 1px solid #202020;
-            display: none;
-            justify-content: space-around;
-            align-items: center;
-            z-index: 9999;
+            position: fixed; bottom: 0; left: 0; width: 100%; height: 60px;
+            background: #0f0f0f; border-top: 1px solid #202020;
+            display: none; justify-content: space-around; align-items: center; z-index: 9999;
         }
         body.is-apk-mode .bottom-nav-bar { display: flex !important; }
-
         .bottom-nav-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: #888;
-            font-size: 11px;
-            font-weight: 600;
-            gap: 3px;
-            background: transparent;
-            border: none;
-            cursor: pointer;
-            width: 45%;
-            height: 100%;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            color: #888; font-size: 11px; font-weight: 600; gap: 3px;
+            background: transparent; border: none; cursor: pointer; width: 45%; height: 100%;
         }
         .bottom-nav-item svg { width: 22px; height: 22px; fill: currentColor; }
         .bottom-nav-item.active { color: #E50914; }
 
-        /* SIDE MENU OVERLAY */
         .menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 999999; display: none; }
         .menu-box { background: #141414; width: 260px; height: 100%; padding: 20px; display: flex; flex-direction: column; gap: 15px; border-right: 1px solid #222; }
         .menu-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #2a2a2a; padding-bottom: 15px; }
@@ -494,244 +329,86 @@
         .menu-item { background: #1f1f1f; color: white; padding: 12px 15px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 10px; cursor: pointer; }
         .menu-item:hover { background: #E50914; }
 
-        /* MOVIE DETAIL MODAL */
-        .movie-detail-modal {
-            position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background-color: #060913;
-            z-index: 200000;
-            overflow-y: auto;
-            display: none;
-            padding: 16px 14px 60px 14px;
+        .movie-detail-modal, .episode-screen-modal {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background-color: #060913; overflow-y: auto; display: none; padding: 16px 14px 60px 14px;
         }
+        .movie-detail-modal { z-index: 200000; }
+        .episode-screen-modal { z-index: 300000; }
 
-        /* DEDICATED EPISODE LIST SCREEN */
-        .episode-screen-modal {
-            position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background-color: #060913;
-            z-index: 300000;
-            overflow-y: auto;
-            display: none;
-            padding: 16px 14px 60px 14px;
-        }
-
-        .ep-list-container {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            margin-top: 15px;
-        }
-
+        .ep-list-container { display: flex; flex-direction: column; gap: 12px; margin-top: 15px; }
         .ep-row-btn {
-            background: #0b1329;
-            border: 1px solid #1e293b;
-            border-radius: 12px;
-            padding: 16px 18px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            cursor: pointer;
-            transition: border-color 0.2s, transform 0.1s;
+            background: #0b1329; border: 1px solid #1e293b; border-radius: 12px; padding: 16px 18px;
+            display: flex; align-items: center; justify-content: space-between; cursor: pointer;
         }
         .ep-row-btn:hover { border-color: #00d592; }
-        .ep-row-btn:active { transform: scale(0.98); }
-
-        .ep-row-title {
-            font-size: 15px;
-            font-weight: 700;
-            color: #ffffff;
-        }
-
-        .ep-row-dl-tag {
-            background: #00d592;
-            color: #032015;
-            font-size: 12px;
-            font-weight: 800;
-            padding: 6px 14px;
-            border-radius: 20px;
-        }
+        .ep-row-title { font-size: 15px; font-weight: 700; color: #ffffff; }
+        .ep-row-dl-tag { background: #00d592; color: #032015; font-size: 12px; font-weight: 800; padding: 6px 14px; border-radius: 20px; }
 
         .detail-top-nav {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 16px;
-            position: sticky;
-            top: 0;
-            background: #060913;
-            padding: 8px 0;
-            z-index: 10;
+            display: flex; align-items: center; justify-content: space-between;
+            margin-bottom: 16px; position: sticky; top: 0; background: #060913; padding: 8px 0; z-index: 10;
         }
-
-        .detail-close-btn {
-            background: #1e293b;
-            color: #fff;
-            border: none;
-            padding: 7px 18px;
-            border-radius: 20px;
-            font-size: 13px;
-            cursor: pointer;
-            font-weight: 700;
-        }
+        .detail-close-btn { background: #1e293b; color: #fff; border: none; padding: 7px 18px; border-radius: 20px; font-size: 13px; cursor: pointer; font-weight: 700; }
 
         .detail-header-card {
-            background: #0b1329;
-            border: 1px solid #1e293b;
-            border-radius: 16px;
-            padding: 14px;
-            display: flex;
-            gap: 14px;
-            margin-bottom: 16px;
+            background: #0b1329; border: 1px solid #1e293b; border-radius: 16px; padding: 14px;
+            display: flex; gap: 14px; margin-bottom: 16px;
         }
+        .detail-header-card img { width: 105px; height: 150px; border-radius: 10px; object-fit: cover; }
+        .detail-header-info { display: flex; flex-direction: column; justify-content: center; }
+        .detail-header-info h2 { font-size: 16px; font-weight: 700; color: #fff; line-height: 1.4; margin-bottom: 10px; }
+        .detail-header-badges { display: flex; gap: 6px; font-size: 11px; color: #94a3b8; }
 
-        .detail-header-card img {
-            width: 105px;
-            height: 150px;
-            border-radius: 10px;
-            object-fit: cover;
-        }
-
-        .detail-header-info {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .detail-header-info h2 {
-            font-size: 16px;
-            font-weight: 700;
-            color: #fff;
-            line-height: 1.4;
-            margin-bottom: 10px;
-        }
-
-        .detail-header-badges {
-            display: flex;
-            gap: 6px;
-            font-size: 11px;
-            color: #94a3b8;
-        }
-
-        .detail-info-table {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            margin-bottom: 20px;
-        }
-
-        .info-row-box {
-            background: #0b1329;
-            border: 1px solid #1e293b;
-            border-radius: 10px;
-            padding: 11px 14px;
-            font-size: 13px;
-            color: #cbd5e1;
-            line-height: 1.5;
-        }
-
-        .info-row-box strong {
-            color: #64748b;
-            font-size: 11px;
-            display: block;
-            text-transform: uppercase;
-            margin-bottom: 3px;
-        }
+        .detail-info-table { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+        .info-row-box { background: #0b1329; border: 1px solid #1e293b; border-radius: 10px; padding: 11px 14px; font-size: 13px; color: #cbd5e1; line-height: 1.5; }
+        .info-row-box strong { color: #64748b; font-size: 11px; display: block; text-transform: uppercase; margin-bottom: 3px; }
 
         .download-box-panel {
-            background: #0b1329;
-            border: 1px solid #1e293b;
-            border-radius: 16px;
-            padding: 20px 14px;
-            text-align: center;
-            margin-bottom: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
+            background: #0b1329; border: 1px solid #1e293b; border-radius: 16px; padding: 20px 14px;
+            text-align: center; margin-bottom: 20px; display: flex; flex-direction: column; gap: 12px;
         }
-
         .download-box-panel h4 { font-size: 16px; font-weight: 700; color: #fff; }
 
-        .filmyfly-dl-btn {
-            background: #00d592;
-            color: #032015;
-            font-weight: 800;
-            font-size: 14px;
-            padding: 14px 20px;
-            border-radius: 10px;
-            border: none;
-            width: 100%;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            box-shadow: 0 4px 15px rgba(0, 213, 146, 0.3);
-            text-decoration: none;
+        /* COLORFUL MULTI-QUALITY DOWNLOAD BUTTONS (dlbtn style) */
+        .dlbtn-list { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+        .dlbtn-list a {
+            display: block; text-align: center; padding: 13px 18px; color: #ffffff;
+            font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 10px;
+            transition: transform 0.15s ease, opacity 0.2s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
         }
+        .dlbtn-list a:active { transform: scale(0.98); }
+        .dlbtn-list .bg1 { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+        .dlbtn-list .bg2 { background: linear-gradient(135deg, #059669, #047857); }
+        .dlbtn-list .bg3 { background: linear-gradient(135deg, #d97706, #b45309); }
+        .dlbtn-list .bg4 { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
+        .dlbtn-list .bg5 { background: linear-gradient(135deg, #db2777, #be185d); }
 
+        .filmyfly-dl-btn {
+            background: #00d592; color: #032015; font-weight: 800; font-size: 14px;
+            padding: 14px 20px; border-radius: 10px; border: none; width: 100%; cursor: pointer;
+            display: flex; align-items: center; justify-content: center; gap: 8px;
+            box-shadow: 0 4px 15px rgba(0, 213, 146, 0.3); text-decoration: none;
+        }
         .share-action-btn {
-            background: #1e293b;
-            color: #38bdf8;
-            border: 1.5px solid #38bdf8;
-            font-weight: 700;
-            font-size: 14px;
-            padding: 13px 20px;
-            border-radius: 10px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            width: 100%;
+            background: #1e293b; color: #38bdf8; border: 1.5px solid #38bdf8; font-weight: 700; font-size: 14px;
+            padding: 13px 20px; border-radius: 10px; cursor: pointer;
+            display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
         }
 
         .screenshot-section {
-            background: #0b1329;
-            border: 1px solid #1e293b;
-            border-radius: 16px;
-            padding: 16px 12px;
-            margin-bottom: 25px;
+            background: #0b1329; border: 1px solid #1e293b; border-radius: 16px;
+            padding: 16px 12px; margin-bottom: 25px;
         }
+        .screenshot-header { text-align: center; color: #38bdf8; font-size: 15px; font-weight: 700; margin-bottom: 14px; }
+        .screenshot-grid { display: flex; flex-direction: column; gap: 10px; border-radius: 10px; overflow: hidden; }
+        .screenshot-grid img { width: 100%; max-height: 380px; object-fit: cover; border-radius: 8px; background: #0f172a; border: 1px solid #1e293b; }
 
-        .screenshot-header {
-            text-align: center;
-            color: #38bdf8;
-            font-size: 15px;
-            font-weight: 700;
-            margin-bottom: 14px;
-        }
-
-        .screenshot-grid {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .screenshot-grid img {
-            width: 100%;
-            max-height: 380px;
-            object-fit: cover;
-            border-radius: 8px;
-            background: #0f172a;
-            border: 1px solid #1e293b;
-        }
-
-        /* SEO FOOTER WITH K-DRAMA KEYWORDS */
         .seo-web-footer {
-            margin: 30px 14px 10px 14px;
-            background: #0b1329;
-            border: 1px solid #1e293b;
-            border-radius: 12px;
-            padding: 16px;
-            font-size: 12px;
-            line-height: 1.6;
-            color: #94a3b8;
-            display: block;
+            margin: 30px 14px 10px 14px; background: #0b1329; border: 1px solid #1e293b;
+            border-radius: 12px; padding: 16px; font-size: 12px; line-height: 1.6; color: #94a3b8; display: block;
         }
-
         .seo-breadcrumb { color: #38bdf8; font-size: 12px; margin-bottom: 12px; font-weight: 600; }
         .seo-tags-box { background: #080d1a; border: 1px solid #172554; border-radius: 8px; padding: 10px; margin-bottom: 14px; word-break: break-word; }
         .seo-tags-box strong { color: #00ff88; }
@@ -742,21 +419,11 @@
         .seo-brand-powered span { color: #E50914; font-weight: 800; }
 
         .copy-toast {
-            position: fixed;
-            bottom: 30px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: #00d592;
-            color: #032015;
-            padding: 10px 22px;
-            border-radius: 25px;
-            font-size: 13px;
-            font-weight: 800;
-            z-index: 999999;
-            display: none;
+            position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%);
+            background: #00d592; color: #032015; padding: 10px 22px; border-radius: 25px;
+            font-size: 13px; font-weight: 800; z-index: 999999; display: none;
             box-shadow: 0 4px 15px rgba(0, 213, 146, 0.5);
         }
-
         .body-locked { overflow: hidden !important; height: 100vh !important; }
     </style>
 </head>
@@ -765,14 +432,12 @@
     <div class="copy-toast" id="copyToast">✔ Link Copied! Send to friends</div>
 
     <main id="appMainContent">
-        <!-- HEADER -->
         <header class="header-bar">
             <div class="header-left-actions">
                 <button class="icon-btn" onclick="openMenu()" aria-label="Menu">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
                 </button>
             </div>
-
             <div class="brand-logo">
                 <svg viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="10"/>
@@ -784,7 +449,6 @@
                 </svg>
                 <h1>Sk CineBuzz</h1>
             </div>
-            
             <div class="header-right-actions">
                 <a href="https://www.appcreator24.com/app4130809-xb3zpc" target="_blank" class="header-apk-btn" id="headerApkBtn" title="Download Android App (APK)">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -799,7 +463,6 @@
             </div>
         </header>
 
-        <!-- SEARCH BAR -->
         <section class="search-container">
             <div class="search-wrapper">
                 <span class="search-icon">
@@ -812,7 +475,6 @@
             </div>
         </section>
 
-        <!-- CATEGORIES BAR (APK ONLY - INCLUDES K-DRAMA) -->
         <nav class="category-container" id="apkCategoryBar">
             <button class="cat-btn active" id="btn-all" onclick="changeCategory('all')">All</button>
             <button class="cat-btn" id="btn-movie" onclick="changeCategory('movie')">Movie</button>
@@ -822,7 +484,6 @@
             <button class="cat-btn" id="btn-kids" onclick="changeCategory('kids')">Kids</button>
         </nav>
 
-        <!-- SEARCH RESULTS CONTAINER -->
         <div id="searchResultsWrapper" style="display: none;">
             <div class="section-header">
                 <h2 class="section-title" id="searchResultTitle">Search Results</h2>
@@ -830,14 +491,10 @@
             <div class="movie-grid" id="searchResultContainer"></div>
         </div>
 
-        <!-- HOMEPAGE FEED -->
         <div id="homeSectionsWrapper">
-            <!-- 1. TRENDING MOVIES -->
             <section id="trendingSection">
                 <div class="section-header">
-                    <h2 class="section-title">
-                        <span style="color:#ff4444;">🔥</span> Trending Movies
-                    </h2>
+                    <h2 class="section-title"><span style="color:#ff4444;">🔥</span> Trending Movies</h2>
                     <span class="see-all-link" onclick="handleTrendingSeeAll()">Top 10 &gt;</span>
                 </div>
                 <div class="trending-carousel-container">
@@ -849,13 +506,11 @@
                 </div>
             </section>
 
-            <!-- AD 1 -->
             <div class="in-page-ad-box" id="inPageAd1" onclick="triggerDirectAd()">
                 <p>⚡ DOWNLOAD 4K MOVIES, K-DRAMA & SERIES FAST</p>
                 <span>Sponsored • Click here to access VIP cloud servers</span>
             </div>
 
-            <!-- 2. NEW RELEASES / LATEST MOVIES -->
             <section id="latestMoviesSection">
                 <div class="section-header">
                     <h2 class="section-title" id="moviesSectionTitle">New Releases</h2>
@@ -867,7 +522,6 @@
                 </div>
             </section>
 
-            <!-- 3. K-DRAMA SECTION (WEBSITE) -->
             <section id="kdramaSection">
                 <div class="section-header">
                     <h2 class="section-title" style="color:#f43f5e;">🇰🇷 K-Drama (Hindi & Multi Audio)</h2>
@@ -876,13 +530,11 @@
                 <div class="movie-grid" id="kdramaContainer"></div>
             </section>
 
-            <!-- AD 2 -->
             <div class="in-page-ad-box" id="inPageAd2" onclick="triggerDirectAd()">
                 <p>🚀 WATCH ALL EPISODES IN HD DUAL AUDIO</p>
                 <span>Instant High-Speed Direct Stream Network</span>
             </div>
 
-            <!-- 4. WEB SERIES -->
             <section id="webSeriesSection">
                 <div class="section-header">
                     <h2 class="section-title" style="color:#a855f7;">📺 Web Series</h2>
@@ -891,13 +543,11 @@
                 <div class="movie-grid" id="seriesContainer"></div>
             </section>
 
-            <!-- AD 3 -->
             <div class="in-page-ad-box" id="inPageAd3" onclick="triggerDirectAd()">
                 <p>🎁 JOIN VIP TELEGRAM & REQUEST ANY CONTENT</p>
                 <span>Direct Google Drive & Mega Links Available</span>
             </div>
 
-            <!-- 5. ANIME -->
             <section id="animeSection">
                 <div class="section-header">
                     <h2 class="section-title" style="color:#ec4899;">⚡ Anime</h2>
@@ -907,29 +557,21 @@
             </section>
         </div>
 
-        <!-- SEO FOOTER WITH K-DRAMA & MULTI-LANGUAGE KEYWORDS -->
         <footer class="seo-web-footer" id="seoWebFooter">
             <div class="seo-breadcrumb">Home » Hollywood, Bollywood, K-Drama & Anime Hindi Dubbed » Dual Audio HD Free Download</div>
-            
             <div class="seo-tags-box">
                 <strong>Tag: </strong>
                 <span>SK CineBuzz, Sk CineBuzz Movie Download, K-Drama Hindi Dubbed Download, Korean Drama All Episodes in Hindi, Latest Movies HD ESub Sk CineBuzz, Hindi Dubbed Movies 480p 720p 1080p, SK CineBuzz Web Series Free, Bollywood Hollywood South Movies, Anime Hindi Dubbed Episodes, HEVC 300MB Dual Audio Movie Download Sk CineBuzz.</span>
             </div>
-
             <h3 class="seo-how-to-header">मूवी और के-ड्रामा (K-Drama) डाउनलोड कैसे करें!</h3>
             <div class="seo-how-to-sub">How To Download Movies, K-Drama & Web Series on SK CineBuzz</div>
-
             <div class="seo-keywords-list">
                 SK CineBuzz, K-Drama in Hindi, Korean Drama Hindi Dubbed, Best K-Drama Download Free, SK CineBuzz New, SkCineBuzz 2026, skcinebuzz xyz, skcinebuzz full hd, skcinebuzz download, sk cine buzz movie, sk cinebuzz web series, hindi dubbed full movies online, south hindi dubbed movies, download 720p hevc dual audio movies
             </div>
-
-            <div class="seo-brand-powered">
-                Powered By: <span>SK CineBuzz</span>
-            </div>
+            <div class="seo-brand-powered">Powered By: <span>SK CineBuzz</span></div>
         </footer>
     </main>
 
-    <!-- FLOATING BOTTOM NAVIGATION -->
     <nav class="bottom-nav-bar" id="bottomNavBar">
         <button class="bottom-nav-item active" id="navHomeBtn" onclick="window.scrollTo({top:0, behavior:'smooth'})">
             <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
@@ -941,7 +583,6 @@
         </button>
     </nav>
 
-    <!-- SIDE MENU OVERLAY -->
     <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()">
         <div class="menu-box" onclick="event.stopPropagation()">
             <div class="menu-header">
@@ -956,7 +597,6 @@
         </div>
     </div>
 
-    <!-- STAGE 1: MOVIE / SERIES DETAIL PAGE -->
     <div class="movie-detail-modal" id="movieDetailModal">
         <div class="detail-top-nav">
             <button class="detail-close-btn" onclick="closeMovieDetail()">← Back</button>
@@ -971,52 +611,33 @@
             <div class="detail-header-info">
                 <h2 id="detailTitle">Movie Title</h2>
                 <div class="detail-header-badges">
-                    <span id="detailYearBadge">2026</span> • 
-                    <span id="detailLangBadge">Hindi Dubbed</span> • 
+                    <span id="detailYearBadge">2026</span> •
+                    <span id="detailLangBadge">Hindi Dubbed</span> •
                     <span class="web-badge-hd">HD</span>
                 </div>
             </div>
         </div>
 
         <div class="detail-info-table">
-            <div class="info-row-box">
-                <strong>NAME</strong>
-                <span id="tableName">Movie Name</span>
-            </div>
-            <div class="info-row-box">
-                <strong>GENRE / DETAIL</strong>
-                <span id="tableGenre">नई फिल्म/सीरीज</span>
-            </div>
-            <div class="info-row-box">
-                <strong>QUALITY</strong>
-                <span>HD ESub • 480p, 720p, 1080p [Dual Audio]</span>
-            </div>
-            <div class="info-row-box">
-                <strong>RELEASE YEAR</strong>
-                <span id="tableYear">2026</span>
-            </div>
-            <div class="info-row-box">
-                <strong>DESCRIPTION</strong>
-                <span id="tableDescription">Enjoy high speed direct download with English subtitles.</span>
-            </div>
+            <div class="info-row-box"><strong>NAME</strong><span id="tableName">Movie Name</span></div>
+            <div class="info-row-box"><strong>GENRE / DETAIL</strong><span id="tableGenre">नई फिल्म/सीरीज</span></div>
+            <div class="info-row-box"><strong>QUALITY</strong><span id="tableQuality">HD ESub • 480p, 720p, 1080p [Dual Audio]</span></div>
+            <div class="info-row-box"><strong>RELEASE YEAR</strong><span id="tableYear">2026</span></div>
+            <div class="info-row-box"><strong>DESCRIPTION</strong><span id="tableDescription">Enjoy high speed direct download with English subtitles.</span></div>
         </div>
 
-        <!-- SCREENSHOT SECTION -->
         <div class="screenshot-section" id="screenshotSection">
-            <div class="screenshot-header">
-                <span>▢</span> Screenshot <span>▢</span>
-            </div>
+            <div class="screenshot-header"><span>▢</span> Screenshot <span>▢</span></div>
             <div class="screenshot-grid" id="screenshotContainer"></div>
         </div>
 
-        <!-- ACTIONS PANEL -->
         <div class="download-box-panel">
             <h4 id="downloadPanelHeading">Download this movie</h4>
+            <div class="dlbtn-list" id="multiDownloadButtons" style="display: none;"></div>
             <button id="modalDirectDownloadBtn" class="filmyfly-dl-btn" onclick="handleDetailDownloadAction()">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
                 <span id="dlBtnText">Download 480p 720p 1080p [HD]</span>
             </button>
-
             <button class="share-action-btn" onclick="shareCurrentMovie()">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="18" cy="5" r="3"></circle>
@@ -1030,40 +651,92 @@
         </div>
     </div>
 
-    <!-- STAGE 2: SEPARATE EPISODE SELECTION SCREEN -->
     <div class="episode-screen-modal" id="episodeScreenModal">
         <div class="detail-top-nav">
             <button class="detail-close-btn" onclick="closeEpisodeScreen()">← Back</button>
             <span style="font-weight: 700; color: #00d592; font-size:14px;">Select Episode</span>
             <span style="width:60px;"></span>
         </div>
-
         <div class="detail-header-card">
             <img id="epScreenPosterImg" src="" alt="Poster">
             <div class="detail-header-info">
                 <h2 id="epScreenTitle">Series Title</h2>
                 <div class="detail-header-badges">
-                    <span class="web-badge-ep">ALL EPISODES</span> • 
+                    <span class="web-badge-ep">ALL EPISODES</span> •
                     <span class="web-badge-hd">HD</span>
                 </div>
             </div>
         </div>
-
         <div class="ep-list-container" id="epListContainer"></div>
     </div>
 
     <script>
+        /* ADS ON/OFF SWITCH */
+        const ADS_ENABLED = false;
+
         const WEBSITE_BASE_URL = "https://sunnisk807325-ship-it.github.io/skcinebuzz/";
-        // FIXED: Direct raw link without /refs/heads/ + cache busting timestamp
-        const githubJsonUrl = "https://raw.githubusercontent.com/sunnisk807325-ship-it/skcinebuzz/main/movies-2.json";
+        const GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sunnisk807325-ship-it/skcinebuzz/refs/heads/main/";
+        const JSON_SOURCES = {
+            movie: `${GITHUB_RAW_BASE}movies.json`,
+            series: `${GITHUB_RAW_BASE}web_series.json`,
+            kdrama: `${GITHUB_RAW_BASE}kdrama.json`,
+            anime: `${GITHUB_RAW_BASE}anime.json`
+        };
+
         const DIRECT_AD_LINK = "https://www.profitableratecpmnetwork.com/z7ugfp2gvg?key=51056f24c227b56e23ae1d945bcf496b";
 
-        let allMoviesList = [];
+        let categoryData = {
+            movie: [],
+            series: [],
+            kdrama: [],
+            anime: []
+        };
+        let allMoviesList = []; // "All" aur Search ke liye deduplicated list
         let activeMovieObj = null;
         let isApkEnvironment = false;
         let currentCategory = 'all';
 
-        /* OPEN LINK IN REAL GOOGLE CHROME FROM ANDROID APK */
+        function normalizeMovieItem(raw, forcedCategory = 'movie') {
+            if (!raw || typeof raw !== 'object') return null;
+
+            const title = (raw.title || raw.name || '').trim();
+            if (!title) return null;
+
+            const info = (raw.info && typeof raw.info === 'object') ? raw.info : {};
+            const yearMatch = title.match(/\b(19|20)\d{2}\b/);
+            const year = raw.year || info.release_date || (yearMatch ? yearMatch[0] : '2026');
+
+            const catLabelMap = {
+                movie: 'MOVIE',
+                series: 'WEB SERIES',
+                kdrama: 'K-DRAMA',
+                anime: 'ANIME'
+            };
+
+            const categoriesArr = Array.isArray(raw.categories) ? raw.categories : [];
+            const genreText = info.genre || categoriesArr.join(', ') || raw.detail || raw.category_badge || catLabelMap[forcedCategory] || 'Movie';
+
+            return {
+                title: title,
+                name: title,
+                category: forcedCategory,
+                categoryLabel: raw.category_badge || catLabelMap[forcedCategory] || 'MOVIE',
+                categories: categoriesArr,
+                year: String(year),
+                image: raw.image || raw.poster || '',
+                poster: raw.poster || raw.image || '',
+                link: raw.link || raw.url || '',
+                url: raw.url || (Array.isArray(raw.download_links) && raw.download_links[0] ? raw.download_links[0].url : raw.link || ''),
+                detail: genreText,
+                quality: info.quality || 'HD ESub • 480p, 720p, 1080p [Dual Audio]',
+                description: info.description || raw.description || `Enjoy ${title} high speed direct download with English subtitles.`,
+                screenshots: Array.isArray(raw.screenshots) ? raw.screenshots : [],
+                download_links: Array.isArray(raw.download_links) ? raw.download_links : [],
+                episodes: Array.isArray(raw.episodes) ? raw.episodes : [],
+                likes: raw.likes || 0
+            };
+        }
+
         function openInRealChrome(targetUrl) {
             const cleanUrl = targetUrl.replace(/^https?:\/\//, '');
             const chromeIntent = `intent://${cleanUrl}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(targetUrl)};end`;
@@ -1073,7 +746,6 @@
         function openSafeTelegram(channelUsername) {
             const cleanUser = channelUsername.replace('@', '').replace('https://t.me/', '');
             const targetUrl = `https://t.me/${cleanUser}`;
-
             if (isApkEnvironment) {
                 window.location.href = `intent://resolve?domain=${cleanUser}#Intent;package=org.telegram.messenger;scheme=tg;S.browser_fallback_url=${encodeURIComponent(targetUrl)};end`;
             } else {
@@ -1081,33 +753,30 @@
             }
         }
 
-        /* STRICT 3-AD LOGIC PER SCREEN (WEBSITE ONLY) */
         let pageAdCount = 0;
         let searchAdTriggered = false;
 
         function openAdPopunder() {
+            if (!ADS_ENABLED) return;
             window.open(DIRECT_AD_LINK, '_blank', 'noopener,noreferrer');
         }
 
         function handleProtectedAction(targetCallback) {
-            if (isApkEnvironment) {
+            if (!ADS_ENABLED || isApkEnvironment) {
                 targetCallback();
                 return;
             }
-
             if (pageAdCount < 3) {
                 pageAdCount++;
                 openAdPopunder();
-                if (pageAdCount >= 3) {
-                    targetCallback();
-                }
+                if (pageAdCount >= 3) targetCallback();
             } else {
                 targetCallback();
             }
         }
 
         function handleSearchFocus() {
-            if (isApkEnvironment) return;
+            if (!ADS_ENABLED || isApkEnvironment) return;
             if (!searchAdTriggered) {
                 searchAdTriggered = true;
                 openAdPopunder();
@@ -1115,17 +784,12 @@
         }
 
         function triggerDirectAd() {
+            if (!ADS_ENABLED) return;
             window.open(DIRECT_AD_LINK, '_blank', 'noopener,noreferrer');
         }
 
-        let seeAllState = {
-            movie: false,
-            kdrama: false,
-            series: false,
-            anime: false
-        };
+        let seeAllState = { movie: false, kdrama: false, series: false, anime: false };
 
-        /* ENVIRONMENT DETECTION (APK VS WEB) */
         function detectEnvironment() {
             const urlParams = new URLSearchParams(window.location.search);
             const ua = navigator.userAgent || '';
@@ -1157,9 +821,10 @@
             } else {
                 document.body.classList.remove('is-apk-mode');
                 if (seoFooter) seoFooter.style.display = 'block';
-                if (ad1) ad1.style.display = 'block';
-                if (ad2) ad2.style.display = 'block';
-                if (ad3) ad3.style.display = 'block';
+                const adDisplay = ADS_ENABLED ? 'block' : 'none';
+                if (ad1) ad1.style.display = adDisplay;
+                if (ad2) ad2.style.display = adDisplay;
+                if (ad3) ad3.style.display = adDisplay;
                 if (webTrending) webTrending.style.display = 'flex';
                 if (kdramaSec) kdramaSec.style.display = 'block';
                 if (webSeriesSec) webSeriesSec.style.display = 'block';
@@ -1167,11 +832,6 @@
                 if (headerApkBtn) headerApkBtn.style.display = 'flex';
                 if (menuApkItem) menuApkItem.style.display = 'flex';
             }
-        }
-
-        function isValidItem(m) {
-            // Flexible check: accept any item that has a valid name
-            return m && typeof m.name === 'string' && m.name.trim().length > 0;
         }
 
         function directLoadImage(imgElement, srcUrl, isPriority = false) {
@@ -1189,17 +849,14 @@
             };
         }
 
-        /* 30-DAY LIKES */
         function addMonthLike(movieName) {
             const key = `sk_likes_30d`;
             let likesMap = JSON.parse(localStorage.getItem(key)) || {};
             const now = Date.now();
             const thirtyDays = 30 * 24 * 60 * 60 * 1000;
-
             if (!likesMap[movieName]) likesMap[movieName] = [];
             likesMap[movieName] = likesMap[movieName].filter(ts => (now - ts) < thirtyDays);
             likesMap[movieName].push(now);
-
             localStorage.setItem(key, JSON.stringify(likesMap));
         }
 
@@ -1208,34 +865,27 @@
             let likesMap = JSON.parse(localStorage.getItem(key)) || {};
             const now = Date.now();
             const thirtyDays = 30 * 24 * 60 * 60 * 1000;
-
             if (!likesMap[movieName]) return 0;
             return likesMap[movieName].filter(ts => (now - ts) < thirtyDays).length;
         }
 
-        /* APK TRENDING CAROUSEL */
         function renderApkTrendingSlider(items) {
             const slider = document.getElementById('apkTrendingSlider');
             if (!slider) return;
             slider.innerHTML = "";
-
             items.slice(0, 10).forEach((movie, index) => {
                 const card = document.createElement('div');
                 card.className = 'trend-card';
                 card.onclick = () => handleMovieClick(movie);
-
                 const img = document.createElement('img');
                 directLoadImage(img, movie.image || movie.poster, index < 3);
-
                 const likes = movie.likes || getMonthLikesCount(movie.name) || 0;
-                const year = movie.year || "2026";
-
                 card.innerHTML = `
                     <div class="trend-badge">#${index + 1}</div>
                     <h3>${movie.name}</h3>
                     <div class="trend-meta">
                         <span class="like-count">👍 ${likes}</span>
-                        <span>| ${year}</span>
+                        <span>| ${movie.year}</span>
                     </div>
                 `;
                 card.prepend(img);
@@ -1243,7 +893,6 @@
             });
         }
 
-        /* RENDER GENERIC SECTION LIST */
         function renderSectionList(items, containerId, limit = null) {
             const container = document.getElementById(containerId);
             if (!container) return;
@@ -1266,15 +915,15 @@
                 imgEl.alt = movie.name;
                 directLoadImage(imgEl, movie.image || movie.poster, index < 4);
 
-                const categoryTag = (movie.category || "MOVIE").toUpperCase();
+                const categoryTag = (movie.categoryLabel || movie.category || "MOVIE").toUpperCase();
                 const yearTag = movie.year || "2026";
-                const detailText = movie.detail || "नई फिल्म/सीरीज";
+                const detailText = movie.detail || "HD ESub";
                 const safeName = (movie.name || '').replace(/'/g, "\\'");
                 const hasEpisodes = Array.isArray(movie.episodes) && movie.episodes.length > 0;
 
                 if (!isApkEnvironment) {
-                    const badgeHtml = hasEpisodes 
-                        ? `<span class="web-badge-ep">${movie.episodes.length} EPISODES</span>` 
+                    const badgeHtml = hasEpisodes
+                        ? `<span class="web-badge-ep">${movie.episodes.length} EPISODES</span>`
                         : `<span class="web-badge-hd">HD</span>`;
 
                     card.innerHTML = `
@@ -1283,15 +932,13 @@
                                 <span>${categoryTag}</span>
                                 <span>${yearTag}</span>
                             </div>
-                            <h3>${movie.name} (${yearTag}) Dual Audio HD ESub</h3>
+                            <h3>${movie.name}</h3>
                             <div class="web-meta-bottom">
                                 <div>
                                     <span>${detailText}</span> &nbsp;
                                     ${badgeHtml}
                                 </div>
-                                <button class="card-share-btn" onclick="event.stopPropagation(); shareMovie('${safeName}')">
-                                    Share
-                                </button>
+                                <button class="card-share-btn" onclick="event.stopPropagation(); shareMovie('${safeName}')">Share</button>
                             </div>
                         </div>
                     `;
@@ -1310,56 +957,57 @@
                     `;
                     card.prepend(imgEl);
                 }
-
                 fragment.appendChild(card);
             });
-
             container.appendChild(fragment);
         }
 
         function toggleSeeAll(type) {
-            if (type === 'movie') {
-                seeAllState.movie = !seeAllState.movie;
-                const movies = allMoviesList.filter(m => (m.category || 'movie').toLowerCase() === 'movie');
-                const btn = document.getElementById('moviesSeeAllBtn');
-                renderSectionList(movies, 'moviesContainer', seeAllState.movie ? null : 10);
-                btn.innerText = seeAllState.movie ? "Show Less" : "See All >";
-            } else if (type === 'kdrama') {
-                seeAllState.kdrama = !seeAllState.kdrama;
-                const kdramas = allMoviesList.filter(m => (m.category || '').toLowerCase() === 'kdrama');
-                const btn = document.getElementById('kdramaSeeAllBtn');
-                renderSectionList(kdramas, 'kdramaContainer', seeAllState.kdrama ? null : 10);
-                btn.innerText = seeAllState.kdrama ? "Show Less" : "See All >";
-            } else if (type === 'series') {
-                seeAllState.series = !seeAllState.series;
-                const series = allMoviesList.filter(m => (m.category || '').toLowerCase() === 'series');
-                const btn = document.getElementById('seriesSeeAllBtn');
-                renderSectionList(series, 'seriesContainer', seeAllState.series ? null : 10);
-                btn.innerText = seeAllState.series ? "Show Less" : "See All >";
-            } else if (type === 'anime') {
-                seeAllState.anime = !seeAllState.anime;
-                const anime = allMoviesList.filter(m => (m.category || '').toLowerCase() === 'anime');
-                const btn = document.getElementById('animeSeeAllBtn');
-                renderSectionList(anime, 'animeContainer', seeAllState.anime ? null : 10);
-                btn.innerText = seeAllState.anime ? "Show Less" : "See All >";
-            }
+            const list = categoryData[type] || [];
+            seeAllState[type] = !seeAllState[type];
+            const btnMap = { movie: 'moviesSeeAllBtn', kdrama: 'kdramaSeeAllBtn', series: 'seriesSeeAllBtn', anime: 'animeSeeAllBtn' };
+            const contMap = { movie: 'moviesContainer', kdrama: 'kdramaContainer', series: 'seriesContainer', anime: 'animeContainer' };
+            renderSectionList(list, contMap[type], seeAllState[type] ? null : 10);
+            document.getElementById(btnMap[type]).innerText = seeAllState[type] ? "Show Less" : "See All >";
         }
 
         function handleTrendingSeeAll() {
             alert("Trending list is limited to Top 10 monthly trending!");
         }
 
-        /* LOAD MOVIES WITH CACHE BUSTING */
+        async function fetchJsonSafe(url, catKey) {
+            try {
+                const res = await fetch(`${url}?t=${Date.now()}`, { cache: "no-store" });
+                if (!res.ok) return [];
+                const json = await res.json();
+                return Array.isArray(json) ? json.map(item => normalizeMovieItem(item, catKey)).filter(Boolean) : [];
+            } catch (err) {
+                console.warn(`Failed to load ${catKey}:`, err);
+                return [];
+            }
+        }
+
         async function loadMovies() {
             try {
-                // Force fresh fetch with cache busting query param
-                const res = await fetch(`${githubJsonUrl}?t=${Date.now()}`, { cache: "no-store" });
-                if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
-                const fetchedData = await res.json();
+                const [movies, series, kdrama, anime] = await Promise.all([
+                    fetchJsonSafe(JSON_SOURCES.movie, 'movie'),
+                    fetchJsonSafe(JSON_SOURCES.series, 'series'),
+                    fetchJsonSafe(JSON_SOURCES.kdrama, 'kdrama'),
+                    fetchJsonSafe(JSON_SOURCES.anime, 'anime')
+                ]);
 
-                allMoviesList = Array.isArray(fetchedData) ? fetchedData.reverse().filter(m => isValidItem(m)) : [];
+                categoryData = { movie: movies, series: series, kdrama: kdrama, anime: anime };
 
-                // 1. TRENDING
+                // "All" aur Search ke liye sabko milayein aur duplicate hata dein
+                const uniqueMap = new Map();
+                [...movies, ...series, ...kdrama, ...anime].forEach(item => {
+                    const key = (item.link || item.name).trim().toLowerCase();
+                    if (key && !uniqueMap.has(key)) {
+                        uniqueMap.set(key, item);
+                    }
+                });
+                allMoviesList = Array.from(uniqueMap.values());
+
                 const trendingList = [...allMoviesList].sort((a, b) => {
                     const lkA = (a.likes || 0) + getMonthLikesCount(a.name);
                     const lkB = (b.likes || 0) + getMonthLikesCount(b.name);
@@ -1371,18 +1019,10 @@
                     renderSectionList(allMoviesList, 'moviesContainer', null);
                 } else {
                     renderSectionList(trendingList, 'webTrendingContainer', 10);
-
-                    const moviesList = allMoviesList.filter(m => (m.category || 'movie').toLowerCase() === 'movie');
-                    renderSectionList(moviesList, 'moviesContainer', 10);
-
-                    const kdramaList = allMoviesList.filter(m => (m.category || '').toLowerCase() === 'kdrama');
-                    renderSectionList(kdramaList, 'kdramaContainer', 10);
-
-                    const seriesList = allMoviesList.filter(m => (m.category || '').toLowerCase() === 'series');
-                    renderSectionList(seriesList, 'seriesContainer', 10);
-
-                    const animeList = allMoviesList.filter(m => (m.category || '').toLowerCase() === 'anime');
-                    renderSectionList(animeList, 'animeContainer', 10);
+                    renderSectionList(categoryData.movie, 'moviesContainer', 10);
+                    renderSectionList(categoryData.kdrama, 'kdramaContainer', 10);
+                    renderSectionList(categoryData.series, 'seriesContainer', 10);
+                    renderSectionList(categoryData.anime, 'animeContainer', 10);
                 }
 
                 handleIncomingSharedMovie();
@@ -1392,21 +1032,28 @@
             }
         }
 
-        /* CATEGORY SWITCH (APK ONLY) */
         function changeCategory(cat) {
             currentCategory = cat;
             document.querySelectorAll('.cat-btn').forEach(btn => btn.classList.remove('active'));
             const activeBtn = document.getElementById(`btn-${cat}`);
             if (activeBtn) activeBtn.classList.add('active');
 
-            let filtered = allMoviesList;
-            if (cat !== 'all') {
-                filtered = allMoviesList.filter(m => (m.category || 'movie').toLowerCase() === cat);
+            let filtered = [];
+            if (cat === 'all') {
+                filtered = allMoviesList;
+            } else if (cat === 'kids') {
+                filtered = allMoviesList.filter(m =>
+                    (m.detail || '').toLowerCase().includes('kids') ||
+                    (m.detail || '').toLowerCase().includes('animation') ||
+                    (m.name || '').toLowerCase().includes('kids')
+                );
+            } else {
+                filtered = categoryData[cat] || [];
             }
+
             renderSectionList(filtered, 'moviesContainer', null);
         }
 
-        /* SHARE SYSTEM */
         function createDirectMovieLink(movieName) {
             return `${WEBSITE_BASE_URL}?movie=${encodeURIComponent(movieName.trim())}`;
         }
@@ -1424,10 +1071,8 @@
             const shareUrl = createDirectMovieLink(movieName);
             const shareTitle = `${movieName} - Sk CineBuzz`;
             const shareText = `Watch & Download "${movieName}" Full HD! Open here:\n${shareUrl}`;
-
             if (navigator.share && window.isSecureContext) {
-                navigator.share({ title: shareTitle, text: shareText, url: shareUrl })
-                    .catch(() => fallbackShare(shareText, shareUrl));
+                navigator.share({ title: shareTitle, text: shareText, url: shareUrl }).catch(() => fallbackShare(shareText, shareUrl));
             } else {
                 fallbackShare(shareText, shareUrl);
             }
@@ -1435,50 +1080,41 @@
 
         function fallbackShare(shareText, shareUrl) {
             if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(shareUrl).then(() => {
-                    showToast("✔ Link Copied! Opening WhatsApp...");
-                }).catch(() => {});
+                navigator.clipboard.writeText(shareUrl).then(() => showToast("✔ Link Copied! Opening WhatsApp...")).catch(() => {});
             }
-            setTimeout(() => {
-                window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`, '_blank');
-            }, 300);
+            setTimeout(() => window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`, '_blank'), 300);
         }
 
         function shareCurrentMovie() {
             if (activeMovieObj && activeMovieObj.name) shareMovie(activeMovieObj.name);
         }
 
-        /* CLICK HANDLER: APK OPENS DIRECTLY IN REAL CHROME BROWSER */
         function handleMovieClick(movie) {
             addMonthLike(movie.name);
-
             if (isApkEnvironment) {
-                const targetUrl = createDirectMovieLink(movie.name);
-                openInRealChrome(targetUrl);
+                openInRealChrome(createDirectMovieLink(movie.name));
             } else {
-                handleProtectedAction(() => {
-                    openMovieDetailModal(movie);
-                });
+                handleProtectedAction(() => openMovieDetailModal(movie));
             }
         }
 
-        /* STAGE 1: DETAIL PAGE */
         function openMovieDetailModal(movie) {
             activeMovieObj = movie;
             window.history.pushState({ modal: 'detail' }, "");
-
             pageAdCount = 0;
 
             const isEpisodeWise = Array.isArray(movie.episodes) && movie.episodes.length > 0;
+            const hasMultiDownloads = Array.isArray(movie.download_links) && movie.download_links.length > 0;
 
             document.getElementById('detailTitle').innerText = movie.name;
             document.getElementById('detailYearBadge').innerText = movie.year || '2026';
-            document.getElementById('detailLangBadge').innerText = (movie.category || 'Movie').toUpperCase();
+            document.getElementById('detailLangBadge').innerText = (movie.categoryLabel || movie.category || 'Movie').toUpperCase();
 
-            document.getElementById('tableName').innerText = `${movie.name} (${movie.year || 2026}) Dual Audio HD ESub`;
+            document.getElementById('tableName').innerText = movie.name;
             document.getElementById('tableGenre').innerText = movie.detail || 'Action, Drama';
+            document.getElementById('tableQuality').innerText = movie.quality || 'HD ESub • 480p, 720p, 1080p';
             document.getElementById('tableYear').innerText = movie.year || '2026';
-            document.getElementById('tableDescription').innerText = `Enjoy ${movie.name} high speed direct download with English subtitles.`;
+            document.getElementById('tableDescription').innerText = movie.description;
 
             directLoadImage(document.getElementById('detailPosterImg'), movie.image || movie.poster, true);
 
@@ -1486,89 +1122,103 @@
             const scContainer = document.getElementById('screenshotContainer');
             scContainer.innerHTML = "";
 
-            const screenshotUrl = movie.poster || movie.image;
-            if (screenshotUrl) {
+            if (Array.isArray(movie.screenshots) && movie.screenshots.length > 0) {
+                movie.screenshots.forEach(ssUrl => {
+                    const sImg = document.createElement('img');
+                    directLoadImage(sImg, ssUrl);
+                    scContainer.appendChild(sImg);
+                });
+                sec.style.display = 'block';
+            } else if (movie.poster || movie.image) {
                 const sImg = document.createElement('img');
-                directLoadImage(sImg, screenshotUrl);
+                directLoadImage(sImg, movie.poster || movie.image);
                 scContainer.appendChild(sImg);
                 sec.style.display = 'block';
             } else {
                 sec.style.display = 'none';
             }
 
+            const multiBtnBox = document.getElementById('multiDownloadButtons');
+            const singleBtn = document.getElementById('modalDirectDownloadBtn');
+            multiBtnBox.innerHTML = "";
+
             if (isEpisodeWise) {
+                multiBtnBox.style.display = 'none';
+                singleBtn.style.display = 'flex';
                 document.getElementById('downloadPanelHeading').innerText = "All Episodes Available";
                 document.getElementById('dlBtnText').innerText = `View & Download Episodes (${movie.episodes.length})`;
+            } else if (hasMultiDownloads) {
+                singleBtn.style.display = 'none';
+                multiBtnBox.style.display = 'flex';
+                document.getElementById('downloadPanelHeading').innerText = "Select Quality to Download";
+
+                const bgClasses = ['bg2', 'bg1', 'bg3', 'bg4', 'bg5'];
+                movie.download_links.forEach((btnObj, idx) => {
+                    const a = document.createElement('a');
+                    a.href = btnObj.url;
+                    a.target = "_blank";
+                    a.rel = "noopener noreferrer";
+                    a.className = btnObj.class || bgClasses[idx % bgClasses.length];
+                    const sizeSuffix = btnObj.size ? ` (${btnObj.size})` : '';
+                    a.innerText = `⬇ ${btnObj.label || 'Download HD'}${sizeSuffix}`;
+                    a.onclick = (e) => {
+                        if (ADS_ENABLED && !isApkEnvironment) {
+                            e.preventDefault();
+                            handleProtectedAction(() => window.open(btnObj.url, '_blank', 'noopener,noreferrer'));
+                        }
+                    };
+                    multiBtnBox.appendChild(a);
+                });
             } else {
+                multiBtnBox.style.display = 'none';
+                singleBtn.style.display = 'flex';
                 document.getElementById('downloadPanelHeading').innerText = "Download this movie";
                 document.getElementById('dlBtnText').innerText = "Download 480p 720p 1080p [HD]";
             }
 
             document.getElementById('movieDetailModal').style.display = 'block';
             document.getElementById('main-body').classList.add('body-locked');
-            window.scrollTo(0,0);
+            window.scrollTo(0, 0);
         }
 
         function handleDetailDownloadAction() {
             if (!activeMovieObj) return;
             const isEpisodeWise = Array.isArray(activeMovieObj.episodes) && activeMovieObj.episodes.length > 0;
-
             handleProtectedAction(() => {
                 if (isEpisodeWise) {
                     openEpisodeSelectionScreen(activeMovieObj);
                 } else {
-                    if (!activeMovieObj.url) return alert("Download link not available yet.");
-                    let targetUrl = activeMovieObj.url;
-                    if (targetUrl.includes("drive.google.com") && targetUrl.includes("/view")) {
-                        targetUrl = targetUrl.replace("/view", "/preview");
-                    }
-                    window.open(targetUrl, '_blank', 'noopener,noreferrer');
+                    const targetUrl = activeMovieObj.url || activeMovieObj.link;
+                    if (!targetUrl) return alert("Download link not available yet.");
+                    const finalUrl = (targetUrl.includes("drive.google.com") && targetUrl.includes("/view"))
+                        ? targetUrl.replace("/view", "/preview") : targetUrl;
+                    window.open(finalUrl, '_blank', 'noopener,noreferrer');
                 }
             });
         }
 
-        /* STAGE 2: SEPARATE EPISODE SELECTION SCREEN */
         function openEpisodeSelectionScreen(movie) {
             window.history.pushState({ modal: 'episodes' }, "");
             pageAdCount = 0;
-
             document.getElementById('epScreenTitle').innerText = movie.name;
             directLoadImage(document.getElementById('epScreenPosterImg'), movie.image || movie.poster, true);
-
             const epContainer = document.getElementById('epListContainer');
             epContainer.innerHTML = "";
-
             movie.episodes.forEach((ep, idx) => {
-                const epTitle = ep.name || `Episode ${idx + 1}`;
-                const epUrl = ep.url;
-
                 const row = document.createElement('div');
                 row.className = 'ep-row-btn';
-                row.onclick = () => {
-                    handleProtectedAction(() => {
-                        let cleanEpUrl = epUrl;
-                        if (cleanEpUrl.includes("drive.google.com") && cleanEpUrl.includes("/view")) {
-                            cleanEpUrl = cleanEpUrl.replace("/view", "/preview");
-                        }
-                        window.open(cleanEpUrl, '_blank', 'noopener,noreferrer');
-                    });
-                };
-
-                row.innerHTML = `
-                    <span class="ep-row-title">🎬 ${epTitle}</span>
-                    <span class="ep-row-dl-tag">Download</span>
-                `;
+                row.onclick = () => handleProtectedAction(() => {
+                    const cleanEpUrl = (ep.url.includes("drive.google.com") && ep.url.includes("/view"))
+                        ? ep.url.replace("/view", "/preview") : ep.url;
+                    window.open(cleanEpUrl, '_blank', 'noopener,noreferrer');
+                });
+                row.innerHTML = `<span class="ep-row-title">🎬 ${ep.name || 'Episode ' + (idx + 1)}</span><span class="ep-row-dl-tag">Download</span>`;
                 epContainer.appendChild(row);
             });
-
             document.getElementById('episodeScreenModal').style.display = 'block';
         }
 
-        function closeEpisodeScreen() {
-            document.getElementById('episodeScreenModal').style.display = 'none';
-            pageAdCount = 0;
-        }
-
+        function closeEpisodeScreen() { document.getElementById('episodeScreenModal').style.display = 'none'; pageAdCount = 0; }
         function closeMovieDetail() {
             document.getElementById('movieDetailModal').style.display = 'none';
             document.getElementById('episodeScreenModal').style.display = 'none';
@@ -1577,17 +1227,14 @@
             pageAdCount = 0;
         }
 
-        /* SEARCH INPUT */
         function handleSearchInput() {
             const rawSearch = document.getElementById('searchBox').value.trim().toLowerCase();
             const searchWrapper = document.getElementById('searchResultsWrapper');
             const homeWrapper = document.getElementById('homeSectionsWrapper');
-
             if (rawSearch) {
                 homeWrapper.style.display = 'none';
                 searchWrapper.style.display = 'block';
                 document.getElementById('searchResultTitle').innerText = `🔍 Results for: "${rawSearch}"`;
-
                 const filtered = allMoviesList.filter(m => (m.name || '').toLowerCase().includes(rawSearch));
                 renderSectionList(filtered, 'searchResultContainer', null);
             } else {
@@ -1605,16 +1252,14 @@
             const rec = new SpeechRec();
             rec.lang = 'hi-IN';
             rec.onresult = (e) => {
-                const text = e.results[0][0].transcript;
-                document.getElementById('searchBox').value = text;
+                document.getElementById('searchBox').value = e.results[0][0].transcript;
                 handleSearchInput();
             };
             rec.start();
         }
 
         function handleIncomingSharedMovie() {
-            const urlParams = new URLSearchParams(window.location.search);
-            const movieParam = urlParams.get('movie');
+            const movieParam = new URLSearchParams(window.location.search).get('movie');
             if (movieParam) {
                 const target = decodeURIComponent(movieParam).trim().toLowerCase();
                 const found = allMoviesList.find(m => m.name && m.name.trim().toLowerCase() === target);
@@ -1638,4 +1283,3 @@
     </script>
 </body>
 </html>
-
